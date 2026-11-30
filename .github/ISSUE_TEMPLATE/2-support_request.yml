@@ -1,47 +1,47 @@
-name: "❓ Support-Anfrage"
-description: "Du hast eine Frage zur Installation, Konfiguration oder Nutzung eines Plugins?"
+name: "❓ Support Request"
+description: "Have a question about installing, configuring or using a plugin?"
 title: "[Support] "
 labels: ["support", "question"]
 body:
   - type: markdown
     attributes:
       value: |
-        Hallo! 👋 Beschreibe kurz dein Anliegen, wir helfen dir gerne weiter.
+        Hi there! 👋 Briefly describe your issue and we'll be happy to help.
 
   - type: input
     id: plugin
     attributes:
       label: "🔌 Plugin & Version"
-      placeholder: "z. B. ChunkClaim 1.4.2"
+      placeholder: "e.g. ChunkClaim 1.4.2"
     validations:
       required: true
 
   - type: input
     id: mc-version
     attributes:
-      label: "🧱 Minecraft-Version"
-      placeholder: "z. B. 1.21.1"
+      label: "🧱 Minecraft Version"
+      placeholder: "e.g. 1.21.1"
     validations:
       required: true
 
   - type: dropdown
     id: server-software
     attributes:
-      label: "🖥️ Server-Software"
+      label: "🖥️ Server Software"
       options:
         - Paper
         - Purpur
         - Spigot
         - Folia
         - Velocity
-        - Andere
+        - Other
     validations:
       required: true
 
   - type: textarea
     id: question
     attributes:
-      label: "💬 Deine Frage"
-      description: "Wobei brauchst du Hilfe?"
+      label: "💬 Your Question"
+      description: "What do you need help with?"
     validations:
       required: true

@@ -1,25 +1,25 @@
-name: "✨ Funktionswunsch"
-description: "Schlage eine neue Funktion oder eine Verbesserung für ein Plugin vor."
+name: "✨ Feature Request"
+description: "Suggest a new feature or improvement for a plugin."
 title: "[Feature] "
 labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
       value: |
-        Danke für deine Idee! 💡
+        Thanks for your idea! 💡
 
   - type: input
     id: plugin
     attributes:
       label: "🔌 Plugin"
-      placeholder: "z. B. ChunkClaim"
+      placeholder: "e.g. ChunkClaim"
     validations:
       required: true
 
   - type: textarea
     id: idea
     attributes:
-      label: "🚀 Deine Idee"
-      description: "Was soll das Plugin können und wofür brauchst du es?"
+      label: "🚀 Your Idea"
+      description: "What should the plugin be able to do, and why do you need it?"
     validations:
       required: true

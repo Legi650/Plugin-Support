@@ -1,68 +1,68 @@
-name: "🐛 Fehlerbericht"
-description: "Melde einen Fehler, Absturz oder unerwartetes Verhalten eines Plugins."
+name: "🐛 Bug Report"
+description: "Report a bug, crash or unexpected behavior of a plugin."
 title: "[Bug] "
 labels: ["bug", "triage"]
 body:
   - type: markdown
     attributes:
       value: |
-        Danke, dass du einen Fehler meldest! 🙏 Bitte fülle die Felder kurz aus.
+        Thanks for reporting a bug! 🙏 Please fill out the fields below.
 
   - type: input
     id: plugin
     attributes:
       label: "🔌 Plugin & Version"
-      placeholder: "z. B. ChunkClaim 1.4.2"
+      placeholder: "e.g. ChunkClaim 1.4.2"
     validations:
       required: true
 
   - type: input
     id: mc-version
     attributes:
-      label: "🧱 Minecraft-Version"
-      placeholder: "z. B. 1.21.1"
+      label: "🧱 Minecraft Version"
+      placeholder: "e.g. 1.21.1"
     validations:
       required: true
 
   - type: dropdown
     id: server-software
     attributes:
-      label: "🖥️ Server-Software"
+      label: "🖥️ Server Software"
       options:
         - Paper
         - Purpur
         - Spigot
         - Folia
         - Velocity
-        - Andere
+        - Other
     validations:
       required: true
 
   - type: dropdown
     id: java-version
     attributes:
-      label: "☕ Java-Version"
+      label: "☕ Java Version"
       options:
         - Java 21
         - Java 17
-        - Java 22 oder neuer
-        - Weiß ich nicht
+        - Java 22 or newer
+        - I don't know
     validations:
       required: true
 
   - type: textarea
     id: description
     attributes:
-      label: "📝 Was ist passiert?"
-      description: "Beschreibe den Fehler kurz und verständlich."
+      label: "📝 What happened?"
+      description: "Briefly describe the bug."
     validations:
       required: true
 
   - type: textarea
     id: logs
     attributes:
-      label: "📄 Fehlermeldung / Logs"
-      description: "Optional. Lange Logs bitte über [mclo.gs](https://mclo.gs) teilen. ⚠️ Keine Passwörter oder Tokens posten!"
+      label: "📄 Error Message / Logs"
+      description: "Optional. Please share long logs via [mclo.gs](https://mclo.gs). ⚠️ Do not post passwords or tokens!"
       render: shell
     validations:
       required: false

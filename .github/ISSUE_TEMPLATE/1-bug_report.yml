@@ -6,31 +6,13 @@ body:
   - type: markdown
     attributes:
       value: |
-        ## 🐛 Fehlerbericht
-        Danke, dass du dir die Zeit nimmst, einen Fehler zu melden! 🙏
-        Je genauer deine Angaben sind, desto schneller können wir das Problem finden und beheben.
-
-        > 💡 **Tipp:** Prüfe vorher kurz unter [Issues](https://github.com/Legi650/Plugin-Support-/issues), ob der Fehler bereits gemeldet wurde.
-
-  - type: markdown
-    attributes:
-      value: "### 🔌 Plugin & Server-Umgebung"
+        Danke, dass du einen Fehler meldest! 🙏 Bitte fülle die Felder kurz aus.
 
   - type: input
     id: plugin
     attributes:
-      label: "🔌 Plugin-Name"
-      description: "Um welches Plugin geht es?"
-      placeholder: "z. B. ChunkClaim"
-    validations:
-      required: true
-
-  - type: input
-    id: plugin-version
-    attributes:
-      label: "🏷️ Plugin-Version"
-      description: "Zu finden mit `/version <Plugin>` oder im Dateinamen der .jar."
-      placeholder: "z. B. 1.4.2"
+      label: "🔌 Plugin & Version"
+      placeholder: "z. B. ChunkClaim 1.4.2"
     validations:
       required: true
 
@@ -52,109 +34,35 @@ body:
         - Spigot
         - Folia
         - Velocity
-        - BungeeCord / Waterfall
-        - Andere (bitte unten angeben)
+        - Andere
     validations:
       required: true
-
-  - type: input
-    id: server-build
-    attributes:
-      label: "🔢 Server-Software-Version / Build"
-      description: "Ausgabe von `/version` in der Konsole."
-      placeholder: "z. B. Paper 1.21.1 #130"
-    validations:
-      required: false
 
   - type: dropdown
     id: java-version
     attributes:
       label: "☕ Java-Version"
-      description: "Herausfinden mit `java -version`."
       options:
         - Java 21
         - Java 17
         - Java 22 oder neuer
-        - Java 16 oder älter
         - Weiß ich nicht
     validations:
       required: true
 
   - type: textarea
-    id: other-plugins
-    attributes:
-      label: "🧩 Weitere installierte Plugins"
-      description: "Optional – besonders relevant sind z. B. LuckPerms, Vault, WorldGuard."
-      placeholder: "LuckPerms, Vault, …"
-    validations:
-      required: false
-
-  - type: markdown
-    attributes:
-      value: "### 📝 Der Fehler"
-
-  - type: textarea
     id: description
     attributes:
-      label: "📝 Beschreibung"
-      description: "Beschreibe kurz und verständlich, was passiert."
-      placeholder: "Wenn ich … mache, passiert …"
-    validations:
-      required: true
-
-  - type: textarea
-    id: steps
-    attributes:
-      label: "🔁 Schritte zum Reproduzieren"
-      description: "Wie können wir den Fehler nachstellen?"
-      value: |
-        1.
-        2.
-        3.
-    validations:
-      required: true
-
-  - type: textarea
-    id: expected
-    attributes:
-      label: "✅ Erwartetes Verhalten"
-      description: "Was hätte eigentlich passieren sollen?"
-    validations:
-      required: true
-
-  - type: textarea
-    id: actual
-    attributes:
-      label: "❌ Tatsächliches Verhalten"
-      description: "Was ist stattdessen passiert?"
+      label: "📝 Was ist passiert?"
+      description: "Beschreibe den Fehler kurz und verständlich."
     validations:
       required: true
 
   - type: textarea
     id: logs
     attributes:
-      label: "📄 Fehlermeldungen & Logs"
-      description: "Relevante Ausschnitte aus der Konsole oder `logs/latest.log`. Lange Logs bitte über [mclo.gs](https://mclo.gs) teilen und den Link einfügen."
+      label: "📄 Fehlermeldung / Logs"
+      description: "Optional. Lange Logs bitte über [mclo.gs](https://mclo.gs) teilen. ⚠️ Keine Passwörter oder Tokens posten!"
       render: shell
     validations:
       required: false
-
-  - type: textarea
-    id: additional
-    attributes:
-      label: "➕ Zusätzliche Informationen"
-      description: "Screenshots, Videos, Config-Ausschnitte oder alles andere, was helfen könnte. Bilder kannst du einfach hier hineinziehen."
-    validations:
-      required: false
-
-  - type: checkboxes
-    id: checklist
-    attributes:
-      label: "☑️ Checkliste"
-      options:
-        - label: "Ich habe geprüft, dass dieser Fehler noch nicht gemeldet wurde."
-          required: true
-        - label: "Ich verwende die **neueste Version** des Plugins."
-          required: true
-        - label: "Ich habe keine sensiblen Daten (Passwörter, Tokens, IPs) veröffentlicht."
-          required: true

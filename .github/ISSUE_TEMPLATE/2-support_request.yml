@@ -6,29 +6,13 @@ body:
   - type: markdown
     attributes:
       value: |
-        ## ❓ Support-Anfrage
-        Hallo und willkommen! 👋
-        Beschreibe dein Anliegen so genau wie möglich – dann können wir dir schnell und gezielt helfen.
-
-        > ⚠️ **Hinweis:** Wenn etwas eindeutig **kaputt** ist (Fehlermeldung, Absturz), nutze bitte stattdessen die Vorlage **🐛 Fehlerbericht**.
-
-  - type: markdown
-    attributes:
-      value: "### 🔌 Plugin & Server-Umgebung"
+        Hallo! 👋 Beschreibe kurz dein Anliegen, wir helfen dir gerne weiter.
 
   - type: input
     id: plugin
     attributes:
-      label: "🔌 Plugin-Name"
-      placeholder: "z. B. ChunkClaim"
-    validations:
-      required: true
-
-  - type: input
-    id: plugin-version
-    attributes:
-      label: "🏷️ Plugin-Version"
-      placeholder: "z. B. 1.4.2"
+      label: "🔌 Plugin & Version"
+      placeholder: "z. B. ChunkClaim 1.4.2"
     validations:
       required: true
 
@@ -50,39 +34,7 @@ body:
         - Spigot
         - Folia
         - Velocity
-        - BungeeCord / Waterfall
-        - Andere (bitte unten angeben)
-    validations:
-      required: true
-
-  - type: dropdown
-    id: java-version
-    attributes:
-      label: "☕ Java-Version"
-      description: "Herausfinden mit `java -version`."
-      options:
-        - Java 21
-        - Java 17
-        - Java 22 oder neuer
-        - Java 16 oder älter
-        - Weiß ich nicht
-    validations:
-      required: false
-
-  - type: markdown
-    attributes:
-      value: "### 💬 Dein Anliegen"
-
-  - type: dropdown
-    id: category
-    attributes:
-      label: "📂 Worum geht es?"
-      options:
-        - Installation
-        - Konfiguration
-        - Befehle & Berechtigungen
-        - Kompatibilität mit anderen Plugins
-        - Sonstiges
+        - Andere
     validations:
       required: true
 
@@ -90,42 +42,6 @@ body:
     id: question
     attributes:
       label: "💬 Deine Frage"
-      description: "Wobei brauchst du Hilfe? Was möchtest du erreichen?"
+      description: "Wobei brauchst du Hilfe?"
     validations:
       required: true
-
-  - type: textarea
-    id: tried
-    attributes:
-      label: "🔍 Was hast du bereits versucht?"
-      description: "z. B. Config angepasst, Server neu gestartet, Dokumentation gelesen …"
-    validations:
-      required: false
-
-  - type: textarea
-    id: config
-    attributes:
-      label: "⚙️ Konfiguration"
-      description: "Optional: relevanter Ausschnitt aus der `config.yml`. ⚠️ Bitte vorher Passwörter und Tokens entfernen!"
-      render: yaml
-    validations:
-      required: false
-
-  - type: textarea
-    id: logs
-    attributes:
-      label: "📄 Logs"
-      description: "Optional: relevante Konsolenausgaben oder ein Link zu [mclo.gs](https://mclo.gs)."
-      render: shell
-    validations:
-      required: false
-
-  - type: checkboxes
-    id: checklist
-    attributes:
-      label: "☑️ Checkliste"
-      options:
-        - label: "Ich habe die Dokumentation bzw. README des Plugins gelesen."
-          required: true
-        - label: "Ich habe keine sensiblen Daten (Passwörter, Tokens, IPs) veröffentlicht."
-          required: true

@@ -1,0 +1,118 @@
+name: "✨ Funktionswunsch"
+description: "Schlage eine neue Funktion oder eine Verbesserung für ein Plugin vor."
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## ✨ Funktionswunsch
+        Danke für deine Idee! 💡 Gute Vorschläge machen die Plugins für alle besser.
+
+        > 💡 **Tipp:** Schau vorher unter [Issues](https://github.com/Legi650/Plugin-Support-/issues), ob es schon einen ähnlichen Vorschlag gibt – dort kannst du ihn mit 👍 unterstützen.
+
+  - type: input
+    id: plugin
+    attributes:
+      label: "🔌 Plugin-Name"
+      placeholder: "z. B. ChunkClaim"
+    validations:
+      required: true
+
+  - type: input
+    id: plugin-version
+    attributes:
+      label: "🏷️ Aktuell genutzte Plugin-Version"
+      placeholder: "z. B. 1.4.2"
+    validations:
+      required: false
+
+  - type: input
+    id: mc-version
+    attributes:
+      label: "🧱 Minecraft-Version"
+      placeholder: "z. B. 1.21.1"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: server-software
+    attributes:
+      label: "🖥️ Server-Software"
+      options:
+        - Paper
+        - Purpur
+        - Spigot
+        - Folia
+        - Velocity
+        - BungeeCord / Waterfall
+        - Andere
+    validations:
+      required: false
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "🎯 Welches Problem soll gelöst werden?"
+      description: "Beschreibe die Situation, in der dir etwas fehlt."
+      placeholder: "Es nervt, dass ich jedes Mal … muss."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: "🚀 Gewünschte Lösung"
+      description: "Wie sollte die neue Funktion aussehen und funktionieren?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: example
+    attributes:
+      label: "⌨️ Beispiel"
+      description: "Optional: Wie könnten Befehle, Berechtigungen oder Config-Optionen aussehen?"
+      placeholder: |
+        Befehl: /plugin feature <spieler>
+        Berechtigung: plugin.feature.use
+        Config: feature-enabled: true
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "🔄 Alternativen"
+      description: "Hast du andere Lösungen oder Workarounds in Betracht gezogen?"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: audience
+    attributes:
+      label: "👥 Wer profitiert davon?"
+      multiple: true
+      options:
+        - Spieler
+        - Server-Admins
+        - Entwickler
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: "➕ Zusätzliche Informationen"
+      description: "Mockups, Screenshots, Beispiele aus anderen Plugins … Bilder einfach hineinziehen."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "☑️ Checkliste"
+      options:
+        - label: "Ich habe geprüft, dass es noch keinen ähnlichen Funktionswunsch gibt."
+          required: true
+        - label: "Mein Vorschlag bezieht sich auf **ein** konkretes Feature."
+          required: true
